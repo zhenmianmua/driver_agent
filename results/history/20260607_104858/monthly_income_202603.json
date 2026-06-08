@@ -1,0 +1,96 @@
+{
+  "month": "2026-03",
+  "simulate_time_seconds": 154.7,
+  "result_files_count": 2,
+  "drivers": [
+    {
+      "driver_id": "D001",
+      "income": {
+        "gross_income": 26343.13,
+        "distance_km": 5063.39,
+        "cost": 7595.09,
+        "preference_penalty": 0.0,
+        "net_income": 18748.04
+      },
+      "token_usage": {
+        "prompt_tokens": 444772,
+        "completion_tokens": 2359,
+        "reasoning_tokens": 0,
+        "total_tokens": 447131
+      },
+      "calculation_aborted": false,
+      "validation_error": null,
+      "preference_check": {
+        "rules": [
+          {
+            "rule": "每日连续休息≥8小时",
+            "penalty": 0.0,
+            "preference_text": "我这人熬不住连轴转，每天至少连续停车熄火休息满8小时。",
+            "violations": 0
+          },
+          {
+            "rule": "禁接机械设备",
+            "penalty": 0,
+            "preference_text": "接过两次龙门吊底座、机床铸件，死沉还容易砸坏挡板，机械设备这类活儿我干不了，每接一次都要扣钱。",
+            "violations": 0
+          },
+          {
+            "rule": "不接惠州货源",
+            "penalty": 0.0,
+            "preference_text": "惠州那一路我熟也怕，装货地或卸货地在惠州的货，我一律不接，每接一次都要扣钱。",
+            "violations": 0
+          },
+          {
+            "rule": "每月至少3整天休息",
+            "penalty": 0.0,
+            "preference_text": "爹妈在老家盼着，三月怎么也得抽三个整天完全歇着（00:00~24:00，车处于静止状态），回去陪陪二老。",
+            "off_days": 4
+          },
+          {
+            "rule": "三四号不进深圳",
+            "penalty": 0.0,
+            "preference_text": "三月四号五号交警在深圳查车，这天我不往深圳跑，也别给我派进去那边的货。",
+            "violations": 0
+          }
+        ]
+      }
+    },
+    {
+      "driver_id": "D002",
+      "income": {
+        "gross_income": 0.0,
+        "distance_km": 0.0,
+        "cost": 0.0,
+        "preference_penalty": 0.0,
+        "net_income": 0.0
+      },
+      "token_usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0
+      },
+      "calculation_aborted": true,
+      "validation_error": "ValueError: actions_202603_D002_20260607_104111.jsonl 第 215 行 cargo_id 不存在",
+      "preference_check": {
+        "rules": []
+      }
+    }
+  ],
+  "summary": {
+    "total_net_income_all_drivers": 18748.04,
+    "total_preference_penalty": 0.0,
+    "total_token_usage": {
+      "prompt_tokens": 444772,
+      "completion_tokens": 2359,
+      "reasoning_tokens": 0,
+      "total_tokens": 447131
+    },
+    "failed_driver_count": 1,
+    "failed_drivers": {
+      "D002": "ValueError: actions_202603_D002_20260607_104111.jsonl 第 215 行 cargo_id 不存在"
+    }
+  },
+  "cost_meaning": "cost = distance_km * cost_per_km",
+  "cost_metric": "net_income = gross_income - cost - preference_penalty"
+}

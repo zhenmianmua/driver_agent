@@ -1,0 +1,11 @@
+# Agent 决策服务依赖
+# Python >= 3.10
+#
+# agent/ 自身仅依赖 Python 标准库（re, json, logging, math, time, datetime, typing）。
+# 所有外部通信均通过赛方提供的 SimulationApiPort 接口完成，不直接发起 HTTP 请求。
+# 以下两个包为本地测试时 simkit 与 server 的依赖，评测环境已预装。
+#
+# 本地测试安装方式：
+#   cd demo/server && pip install -r requirements.txt
+numpy>=1.26.0
+requests>=2.32.0

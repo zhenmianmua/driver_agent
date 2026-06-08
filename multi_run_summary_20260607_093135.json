@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-06-07T09:31:35.192181",
+  "runs": 10,
+  "total_duration_s": 0.1,
+  "results": [
+    {
+      "run": 1,
+      "error": "simulation exit 1",
+      "sim_duration_s": 0.0
+    },
+    {
+      "run": 2,
+      "error": "simulation exit 1",
+      "sim_duration_s": 0.0
+    },
+    {
+      "run": 3,
+      "error": "simulation exit 1",
+      "sim_duration_s": 0.0
+    },
+    {
+      "run": 4,
+      "error": "simulation exit 1",
+      "sim_duration_s": 0.0
+    },
+    {
+      "run": 5,
+      "error": "simulation exit 1",
+      "sim_duration_s": 0.0
+    },
+    {
+      "run": 6,
+      "error": "simulation exit 1",
+      "sim_duration_s": 0.0
+    },
+    {
+      "run": 7,
+      "error": "simulation exit 1",
+      "sim_duration_s": 0.0
+    },
+    {
+      "run": 8,
+      "error": "simulation exit 1",
+      "sim_duration_s": 0.0
+    },
+    {
+      "run": 9,
+      "error": "simulation exit 1",
+      "sim_duration_s": 0.0
+    },
+    {
+      "run": 10,
+      "error": "simulation exit 1",
+      "sim_duration_s": 0.0
+    }
+  ]
+}

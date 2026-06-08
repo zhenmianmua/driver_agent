@@ -1,0 +1,30 @@
+{
+  "month": "2026-03",
+  "simulate_time_seconds": 647.32,
+  "simulation_duration_days": 31,
+  "completed_steps": 8,
+  "remaining_cargo_count": 490479,
+  "driver_completed_steps": {
+    "D001": 4,
+    "D002": 4
+  },
+  "driver_result_files": {
+    "D001": "C:\\Users\\72957\\Desktop\\driver_agent\\demo_docs_release_20260529\\demo\\results\\actions_202603_D001_20260606_141916.jsonl",
+    "D002": "C:\\Users\\72957\\Desktop\\driver_agent\\demo_docs_release_20260529\\demo\\results\\actions_202603_D002_20260606_141916.jsonl"
+  },
+  "simulation_max_steps_per_driver": 20000,
+  "driver_max_total_tokens": 5000000,
+  "driver_token_usage": {
+    "D001": 20754,
+    "D002": 20746
+  },
+  "driver_token_limit_stopped": {},
+  "driver_end_reasons": {
+    "D001": "error",
+    "D002": "error"
+  },
+  "driver_simulation_failures": {
+    "D001": "ValueError: 模型返回 content 为空",
+    "D002": "ConnectionError: HTTPSConnectionPool(host='api.deepseek.com', port=443): Read timed out."
+  }
+}

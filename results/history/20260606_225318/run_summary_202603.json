@@ -1,0 +1,27 @@
+{
+  "month": "2026-03",
+  "simulate_time_seconds": 30.31,
+  "simulation_duration_days": 3,
+  "completed_steps": 35,
+  "remaining_cargo_count": 452649,
+  "driver_completed_steps": {
+    "D001": 15,
+    "D002": 20
+  },
+  "driver_result_files": {
+    "D001": "C:\\Users\\72957\\Desktop\\driver_agent\\demo_docs_release_20260529\\demo\\results\\actions_202603_D001_20260606_225229.jsonl",
+    "D002": "C:\\Users\\72957\\Desktop\\driver_agent\\demo_docs_release_20260529\\demo\\results\\actions_202603_D002_20260606_225229.jsonl"
+  },
+  "simulation_max_steps_per_driver": 20,
+  "driver_max_total_tokens": 5000000,
+  "driver_token_usage": {
+    "D001": 46681,
+    "D002": 27298
+  },
+  "driver_token_limit_stopped": {},
+  "driver_end_reasons": {
+    "D001": "normal",
+    "D002": "max_steps"
+  },
+  "driver_simulation_failures": {}
+}

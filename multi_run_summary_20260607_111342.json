@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-06-07T11:13:42.809679",
+  "runs": 5,
+  "total_duration_s": 734.6,
+  "results": [
+    {
+      "run": 1,
+      "sim_duration_s": 156.4,
+      "total_net": 28142.61,
+      "total_penalty": 10200.0,
+      "total_tokens": 750866,
+      "D001_net": 14050.3,
+      "D001_penalty": 4800.0,
+      "D001_penalty_detail": "每日连续休息≥8小时:2次(4800)",
+      "D002_net": 14092.31,
+      "D002_penalty": 5400.0,
+      "D002_penalty_detail": "每日0–6点休息:3次(5400)"
+    },
+    {
+      "run": 2,
+      "sim_duration_s": 132.7,
+      "total_net": 29589.39,
+      "total_penalty": 10200.0,
+      "total_tokens": 573411,
+      "D001_net": 13296.45,
+      "D001_penalty": 4800.0,
+      "D001_penalty_detail": "每日连续休息≥8小时:2次(4800)",
+      "D002_net": 16292.94,
+      "D002_penalty": 5400.0,
+      "D002_penalty_detail": "每日0–6点休息:3次(5400)"
+    },
+    {
+      "run": 3,
+      "sim_duration_s": 134.3,
+      "total_net": 36360.91,
+      "total_penalty": 6000.0,
+      "total_tokens": 575118,
+      "D001_net": 19196.26,
+      "D001_penalty": 2400.0,
+      "D001_penalty_detail": "每日连续休息≥8小时:1次(2400)",
+      "D002_net": 17164.65,
+      "D002_penalty": 3600.0,
+      "D002_penalty_detail": "每日0–6点休息:2次(3600)"
+    },
+    {
+      "run": 4,
+      "sim_duration_s": 144.0,
+      "total_net": 32466.24,
+      "total_penalty": 7800.0,
+      "total_tokens": 663919,
+      "D001_net": 19000.18,
+      "D001_penalty": 2400.0,
+      "D001_penalty_detail": "每日连续休息≥8小时:1次(2400)",
+      "D002_net": 13466.06,
+      "D002_penalty": 5400.0,
+      "D002_penalty_detail": "每日0–6点休息:3次(5400)"
+    },
+    {
+      "run": 5,
+      "sim_duration_s": 141.0,
+      "total_net": 28218.75,
+      "total_penalty": 9000.0,
+      "total_tokens": 618398,
+      "D001_net": 10689.94,
+      "D001_penalty": 7200.0,
+      "D001_penalty_detail": "每日连续休息≥8小时:3次(7200)",
+      "D002_net": 17528.81,
+      "D002_penalty": 1800.0,
+      "D002_penalty_detail": "每日0–6点休息:1次(1800)"
+    }
+  ]
+}
